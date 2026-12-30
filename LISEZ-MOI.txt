@@ -1,0 +1,14 @@
+LEOUIN لعوين — نشر التطبيق على GitHub
+
+1) أنشئ حسابًا على github.com (اسم المستخدم يظهر في الرابط).
+2) أنشئ مستودعًا Public اسمه : اسم-المستخدم.github.io
+3) Add file > Upload files : ارفع كل ملفات هذا المجلد (لا ملف ZIP)، ثم Commit changes.
+4) Settings > Pages > Source : Deploy from a branch > main > /(root) > Save.
+5) بعد دقائق يفتح التطبيق على : https://اسم-المستخدم.github.io/
+
+للتعديل :
+- contenu.js : تاريخ البكالوريا (DATE_BAC)، رقم واتساب، أثمان الكتب (prix)، ودروس 7D.
+- contenu-3as.js و contenu-4as.js : دروس 3AS و 4AS.
+- animations.js : الرسوم المتحركة.
+لا تغيّر livres.js ولا الملفات .bin : هي الكتب المشفرة ومفاتيحها.
+لا ترفع أبدًا ملف «Codes livres Leouin.xlsx» : فيه رموز التفعيل.
